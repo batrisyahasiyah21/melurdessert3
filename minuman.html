@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Minuman</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #83f28f;
+      color: #00c04b;
+      text-align: center;
+    }
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 90%;
+    }
+    th, td {
+      border: 1px solid green;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: green;
+      color: white;
+    }
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+    }
+    input[type=number] {
+      width: 60px;
+      font-size: 16px;
+      text-align: center;
+    }
+    button {
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    a {
+     text-decoration: none;
+     color: #98FB98;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Minuman</h1>
+    <button style="background-color: #03AC13; font-size: 18px; padding: 8px;"><a href="Melur Dessert.html">Home</a></button>
+      &nbsp;
+      &nbsp;
+      &nbsp;
+    <button style="background-color: #03AC13; font-size: 18px; padding: 8px;"><a href="menu special.html">Menu Special</a></button>  
+      &nbsp;
+      &nbsp;
+      &nbsp;
+    <button style="background-color: #03AC13; font-size: 18px; padding: 8px;"><a href="dessert.html">Dessert</a></button>
+    
+
+<table>
+  <tr>
+    <th>Gambar</th>
+    <th>Nama Minuman</th>
+    <th>Harga</th>
+    <th>Kuantiti</th>
+    <th>Pesan</th>
+  </tr>
+  
+  <tr>
+    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC5NImkH8dZI_sYoJzTlt-cJMkiq7V6FKIhH1K2QLvkUEuqK3FnLAC1nldxZ3jYgiGSr8&usqp=CAU" alt="Mango Float"></td>
+    <td>Mango Float</td>
+    <td>RM 10.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty1"></td>
+    <td><button onclick="orderItem('Mango Float', 10, 'qty1')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://bondacoconutshake.myfoodcourt.info/img/PortalImage/1123/Food/1123_10514_1.jpg" alt="Coconut Shakes"></td>
+    <td>Coconut Shakes</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty2"></td>
+    <td><button onclick="orderItem('Coconut Shakes', 5, 'qty2')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://smoothie.school/app/uploads/2020/04/Oreo-Nutella-Milkshake.jpg" alt="Milkshake Oreo"></td>
+    <td>Milkshake Oreo</td>
+    <td>RM 10.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty3"></td>
+    <td><button onclick="orderItem('Milkshake Oreo', 10, 'qty3')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://i.pinimg.com/736x/0e/48/05/0e4805d6b1ed7f7a909909150da5c365.jpg" alt="Milkshake Strawberi"></td>
+    <td>Milkshake Strawberi</td>
+    <td>RM 15.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty4"></td>
+    <td><button onclick="orderItem('Milkshake Strawberi', 10, 'qty4')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://img.freepik.com/premium-photo/refreshing-lychee-soda-with-ice-topped-with-fresh-lychee-mint-isolated-white-background_319982-2337.jpg?w=360" alt="Laici Soda"></td>
+    <td>Laici Soda</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty5"></td>
+    <td><button onclick="orderItem('Laici Soda', 5, 'qty5')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://www.saveur.com/uploads/2019/04/01/7SD4OZMRAULKZD6Q7HO6XSBJVY.jpg?format=webp&optimize=high&precrop=1%3A1%2Csmart" alt="Cendol"></td>
+    <td>Cendol</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty6"></td>
+    <td><button onclick="orderItem('Cendol', 5, 'qty6')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://images.deliveryhero.io/image/fd-my/LH/ka8n-listing.jpg" alt="ABC (Air Batu Campur)"></td>
+    <td>ABC (Air Batu Campur)</td>
+    <td>RM 10.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty7"></td>
+    <td><button onclick="orderItem('ABC (Air Batu Campur)', 10, 'qty7')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://i0.wp.com/ladybosz.com/wp-content/uploads/2024/10/ais-kepal-2.jpg?resize=1021%2C1045&ssl=1" alt="Ais Kepal Milo"></td>
+    <td>Ais Kepal Milo</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty8"></td>
+    <td><button onclick="orderItem('Ais Kepal Milo', 5, 'qty8')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://media2.fishtank.my/media/syokbm/assets/gambar-artikel/2019/disember/kopi_640-1.jpg" alt="Kopi Cuppucino"></td>
+    <td>Kopi Cuppucino</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty9"></td>
+    <td><button onclick="orderItem('Kopi Cuppucino', 3, 'qty9')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://iswari.s3.eu-west-3.amazonaws.com/blog/sc4jfi-.jpg" alt="Matcha Latte"></td>
+    <td>Matcha Latte</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty10"></td>
+    <td><button onclick="orderItem('Matcha Latte',5, 'qty10')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://png.pngtree.com/background/20250607/original/pngtree-lemon-iced-tea-chilled-with-flavor-picture-image_16636502.jpg" alt="Ais Lemon Tea"></td>
+    <td>Ais Lemon Tea</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty11"></td>
+    <td><button onclick="orderItem('Ais Lemon Tea',5, 'qty11')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://shop.majuahmad.com/wp-content/uploads/2022/08/cincau-ice.jpeg" alt="Ais Cincau"></td>
+    <td>Ais Cincau</td>
+    <td>RM 6.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty12"></td>
+    <td><button onclick="orderItem('Ais Cincau',6, 'qty12')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Ib9LozTWZ-nFmuTvVwUEnZAtEhvPVTztHojG_oAlb3mw2VUwImJ5FaOkB_Cjv3khLvw&usqp=CAU" alt="Air Bandung Cincau"></td>
+    <td>Air Bandung Cincau</td>
+    <td>RM 8.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty13"></td>
+    <td><button onclick="orderItem('Air Bandung Cincau',8, 'qty13')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://hostthetoast.com/wp-content/uploads/2019/12/Slow-Cooker-Hot-Chocolate-3.jpg" alt="Hot Chocolate"></td>
+    <td>Hot Chocolate</td>
+    <td>RM 4.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty14"></td>
+    <td><button onclick="orderItem('Hot Chocolate',4, 'qty14')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://i0.wp.com/buatoranglapo.com/wp-content/uploads/2018/06/20180602_005128_0001.png?resize=683%2C1024" alt="Air Koktail"></td>
+    <td>Air Koktail</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty15"></td>
+    <td><button onclick="orderItem('Air Koktail',5, 'qty15')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://www.vitacost.com/blog/wp-content/uploads/2020/07/iStock-673742908_Vega_Salted-Caramel-Latte-500x500.jpg" alt="Salted Caramel Latte"></td>
+    <td>Salted Caramel Latte</td>
+    <td>RM 10.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty16"></td>
+    <td><button onclick="orderItem('Salted Caramel Latte',10, 'qty16')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://teacultureoftheworld.com/cdn/shop/articles/taiwan-milk-tea-with-boba-bubble-pearl-on-plastic-2024-02-05-02-27-11-utc.jpg?v=1714023533&width=2191" alt="Boba Tea"></td>
+    <td>Boba Tea</td>
+    <td>RM 10.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty17"></td>
+    <td><button onclick="orderItem('Boba Tea',10, 'qty17')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://img.freepik.com/premium-photo/tembikai-lychee-watermelon-juice-with-lychee_581937-5162.jpg" alt="Air Tembikai Laici"></td>
+    <td>Air Tembikai Laici</td>
+    <td>RM 8.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty18"></td>
+    <td><button onclick="orderItem('Air Tembikai Laici',8, 'qty18')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.shutterstock.com/image-photo/es-krim-alpukat-avocado-ice-260nw-2475476677.jpg" alt="Avacado Chocolate Smoothie"></td>
+    <td>Avacado Chocolate Smoothie</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty19"></td>
+    <td><button onclick="orderItem('Avacado Chocolate Smoothie',12, 'qty19')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.desamineral.com.my/en/wp-content/uploads/2022/09/500ml.png" alt="Air Mineral Botol"></td>
+    <td>Air Mineral Botol</td>
+    <td>RM 1.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty20"></td>
+    <td><button onclick="orderItem('Air Mineral Botol', 1, 'qty20')">ORDER NOW</button></td>
+  </tr>
+</table>
+
+<script>
+function orderItem(name, price, qtyId) {
+  let qty = parseInt(document.getElementById(qtyId).value);
+  if (qty < 1) {
+    alert("Sila masukkan kuantiti yang sah!");
+    return;
+  }
+
+
+  let order = JSON.parse(localStorage.getItem('order')) || [];
+  order.push({name: name, price: price * qty, quantity: qty});
+  localStorage.setItem('order', JSON.stringify(order));
+  alert(`${name} telah diorder!`);
+  window.location.href = 'pesanan.html';
+}
+</script>
+
+</body>
+</html>

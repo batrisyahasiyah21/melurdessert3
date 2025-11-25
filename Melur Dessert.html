@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MELUR DESSERT</title>
+    <style>
+        /* Gaya asas */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff7f8;
+            text-align: center;
+        }
+
+        /* Banner dan logo */
+        .banner {
+            background-color: #ffe4ec;
+            padding: 20px 0;
+        }
+
+        .banner img {
+            width: 200px;
+            height: auto;
+            border: 5px solid #ff99b8;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(255, 153, 184, 0.6);
+        }
+
+        /* Menu navigasi */
+        .menu {
+            background-color: #ffb6c1;
+            padding: 10px 0;
+        }
+
+        .menu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu ul li {
+            display: inline-block;
+            position: relative;
+            margin: 0 20px;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 18px;
+            transition: color 0.3s ease;
+            padding: 8px;
+        }
+
+        .menu ul li a:hover {
+            color: #800040;
+        }
+
+        /* Anak panah dropdown */
+        .menu ul li a.dropdown-toggle::after {
+            content: " ▼";
+            font-size: 14px;
+            color: #ffffff;
+            transition: transform 0.3s ease;
+        }
+
+        .menu ul li.open a.dropdown-toggle::after {
+            transform: rotate(180deg);
+            color: #800040;
+        }
+
+        /* Dropdown */
+        .menu ul li ul.dropdown {
+            overflow: hidden;
+            max-height: 0;
+            opacity: 0;
+            position: absolute;
+            background-color: #ffc6d6;
+            border-radius: 8px;
+            top: 40px;
+            left: 0;
+            min-width: 160px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            z-index: 10;
+            transition: all 0.4s ease; /* animasi lembut */
+        }
+
+        /* Bila dropdown dibuka */
+        .menu ul li.open ul.dropdown {
+            max-height: 300px; /* cukup tinggi untuk semua item */
+            opacity: 1;
+        }
+
+        .menu ul li ul.dropdown li {
+            display: block;
+            margin: 0;
+        }
+
+        .menu ul li ul.dropdown li a {
+            display: block;
+            padding: 10px 15px;
+            color: #800040;
+            font-size: 16px;
+            text-align: left;
+        }
+
+        .menu ul li ul.dropdown li a:hover {
+            background-color: #ffb6c1;
+            color: white;
+        }
+
+        /* Kandungan utama */
+        .content {
+            padding: 50px 20px;
+        }
+
+        .content h1 {
+            color: #cc3366;
+            font-size: 28px;
+        }
+
+        .content p {
+            color: #333;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <img src="https://marketplace.canva.com/EAGPRqkkZcE/1/0/1600w/canva-cream-pastel-playful-sweet-cakes-and-bakery-badge-logo-JkmlfsLa27E.jpg" alt="Logo Melur Dessert">
+    </div>
+    
+    <nav class="menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li class="has-dropdown">
+                <a href="#menu" class="dropdown-toggle">Menu</a>
+                <ul class="dropdown">
+                    <!----Home--->
+                    <div id="menu">
+                       <body>
+                          <a href="menu special.html">Menu Special</a>
+                          <a href="dessert.html">Dessert</a>
+                          <a href="minuman.html">Minuman</a>
+                       </body>
+                     </div>
+                                      
+                </ul>
+            </li>  
+            <li>
+              <div id="pesanan">
+                <body>
+                    <a href="pesanan.html">Pesanan</a>
+                </body>
+            </li>
+            <li>
+              <div id="komen">
+                <body>
+                    <a href="komen.html">Komen</a>
+                </body>
+            </li>
+        </ul>
+    </nav>
+      <h1 style="color: #800040">Anda Nak Yang Manis-Manis, Datanglah Ke Melur Dessert</h1>
+      <p style="font-size: 30px;">Sekali nak, terus nak lagi!</p>
+    <!-- JavaScript untuk klik dropdown -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const dropdownToggles = document.querySelectorAll(".dropdown-toggle");
+
+            dropdownToggles.forEach(toggle => {
+                toggle.addEventListener("click", function(e) {
+                    e.preventDefault();
+                    const parentLi = this.parentElement;
+
+                    // Tutup dropdown lain bila buka yang baru
+                    document.querySelectorAll(".menu ul li").forEach(li => {
+                        if (li !== parentLi) {
+                            li.classList.remove("open");
+                        }
+                    });
+
+                    // Tukar kelas open
+                    parentLi.classList.toggle("open");
+                });
+            });
+
+            // Tutup dropdown bila klik luar menu
+            document.addEventListener("click", function(e) {
+                if (!e.target.closest(".menu")) {
+                    document.querySelectorAll(".menu ul li").forEach(li => {
+                        li.classList.remove("open");
+                    });
+                }
+            });
+        });
+    </script>
+    
+    <style>
+         div {
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           flex-wrap: wrap;
+         }
+         div img {
+           width: 400px;
+           height: 400px;
+           border: 2px solid 🟥#ff3d0036;
+           border-radius: 13px;
+           box-shadow: 4px 7px 7px 0px 🟥#00000042;
+           cursor: pointer;
+           margin: 10px;
+           transition: 400ms;
+         }
+    </style>
+    <div>
+      <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/cake-dessert-ads-design-template-e5406e1230a72f8a01d52a3de9fbf268_screen.jpg?ts=1737908541" alt="">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqirNzXw_C8C_Qqu1iP9GuzH7RQC4sIcawgdjas9uA2TWJENvuKsTu4h38dqDyICJKeNg&usqp=CAU" alt="">
+      <img src="https://images.soco.id/442-Pilihan-Cromboloni-di-Surabaya-dan-Malang-3.jpg.jpeg" alt="">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkoimx4_YSMH7QPB-oNSwfR03RPnMxZheI2rjNtP3gPthGgLspB7bM8kaI-YFxscc_j7Y&usqp=CAU" alt="">
+      <img src="https://media.istockphoto.com/id/822081368/photo/young-woman-eating-delicious-dessert-at-city-cafe.jpg?s=612x612&w=0&k=20&c=wTvOnx6ffuNG1fKWEHywu8902Ae1S8VR4TbZ65c1bz8=" alt="">
+      <img src="https://www.shutterstock.com/image-photo/closeup-image-young-couple-women-260nw-2314323587.jpg" alt="">
+    </div>
+ 
+</body>
+</html>

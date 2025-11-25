@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Menu Special</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #FFF8E7;
+      color: #ECBE07;
+      text-align: center;
+    }
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 90%;
+    }
+    th, td {
+      border: 1px solid brown;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: brown;
+      color: white;
+    }
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+    }
+    input[type=number] {
+      width: 60px;
+      font-size: 16px;
+      text-align: center;
+    }
+    button {
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    a {
+     text-decoration: none;
+     color: #6F2DA8;
+    }
+
+  </style>
+</head>
+<body>
+
+<h1>Menu Special</h1>
+    <button style="background-color: #FFCDA2; font-size: 18px; padding: 8px;"><a href="Melur Dessert.html" >Home</a></button>
+      &nbsp;
+      &nbsp;
+      &nbsp;
+    <button style="background-color: #FFCDA2; font-size: 18px; padding: 8px;"><a href="dessert.html">Dessert</a></button>  
+      &nbsp;
+      &nbsp;
+      &nbsp;
+    <button style="background-color: #FFCDA2; font-size: 18px; padding: 8px;"><a href="minuman.html" class="btn">Minuman</a></button>
+    
+<table>
+  <tr>
+    <th>Gambar</th>
+    <th>Nama Menu Special</th>
+    <th>Harga</th>
+    <th>Kuantiti</th>
+    <th>Pesan</th>
+  </tr>
+  
+  <tr>
+    <td><img src="https://kunafacrisp.com/wp-content/uploads/2023/11/Crisp-Cheese-Kunafa-Nutella-Topping-scaled.jpg" alt="Kunafa Nutella"></td>
+    <td>Kunafa Nutella</td>
+    <td>RM 20.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty1"></td>
+    <td><button onclick="orderItem('Kunafa Nutella', 20, 'qty1')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://kunafacrisp.com/wp-content/uploads/2024/10/Crisp-Cheese-Kunafa-pistachio-Topping.jpg" alt="Kunafa Pistachio"></td>
+    <td>Kunafa Pistachio</td>
+    <td>RM 20.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty2"></td>
+    <td><button onclick="orderItem('Kunafa Pistachio', 20, 'qty2')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://www.shutterstock.com/image-photo/red-velvet-kunafa-unique-variation-260nw-2500415325.jpg" alt="Kunafa Red Velvet"></td>
+    <td>Kunafa Red Velvet</td>
+    <td>RM 20.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty3"></td>
+    <td><button onclick="orderItem('Kunafa Red Velvet', 20, 'qty3')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg1_dYzfVQirWr-fJMxlq9tpTgXmIRfo337Hkdg46_3pBTjYBYyaEubr6I1-41yEC_Ef4&usqp=CAU" alt="Kunafa Chocolate Oreo"></td>
+    <td>Kunafa Chocolate Oreo</td>
+    <td>RM 20.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty4"></td>
+    <td><button onclick="orderItem('Kunafa Chocolate Oreo', 20, 'qty4')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://kunafacrisp.com/wp-content/uploads/2023/11/milkshake-large.jpg" alt="Aiskrim Kunafa Pistachio Milkshake"></td>
+    <td>Aiskrim Kunafa Pistachio Milkshake</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty5"></td>
+    <td><button onclick="orderItem('Aiskrim Kunafa Pistachio Milkshake', 5, 'qty5')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://kunafacrisp.com/wp-content/uploads/2023/11/Chocolate-Milkshake-L-scaled.jpg" alt="Aiskrim Kunafa Chocolate"></td>
+    <td>Aiskrim Kunafa Chocolate</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty6"></td>
+    <td><button onclick="orderItem('Aiskrim Kunafa Chocolate', 5, 'qty6')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://kunafacrisp.com/wp-content/uploads/2023/11/Biscoff-Milkshake-L.jpg" alt="Aiskrim Kunafa Biscoff"></td>
+    <td>Aiskrim Kunafa Biscoff</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty7"></td>
+    <td><button onclick="orderItem('Aiskrim Kunafa Biscoff', 5, 'qty7')">ORDER NOW</button></td>
+  </tr>
+
+
+
+</table>
+
+  <script>
+    function orderItem(name, price, qtyId) {
+    let qty = parseInt(document.getElementById(qtyId).value);
+    if (qty < 1) {
+    alert("Sila masukkan kuantiti yang sah!");
+    return;
+  }
+
+    let order = JSON.parse(localStorage.getItem('order')) || [];
+    order.push({name: name, price: price * qty, quantity: qty});
+    localStorage.setItem('order', JSON.stringify(order));
+    alert(`${name} telah diorder!`);
+    window.location.href = 'pesanan.html';
+  }
+  </script>
+
+</body>
+</html>

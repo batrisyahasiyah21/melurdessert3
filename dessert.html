@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dessert</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #ffb6c1;
+      color: #800000;
+      text-align: center;
+    }
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 90%;
+    }
+    th, td {
+      border: 1px solid brown;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: brown;
+      color: white;
+    }
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+    }
+    input[type=number] {
+      width: 60px;
+      font-size: 16px;
+      text-align: center;
+    }
+    button {
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    a {
+     text-decoration: none;
+     color: #E0115F;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Menu Special</h1>
+    <button style="background-color: #FCA3B7; font-size: 18px; padding: 8px;"><a href="Melur Dessert.html">Home</a></button>
+      &nbsp;
+      &nbsp;
+      &nbsp;
+    <button style="background-color: #FCA3B7; font-size: 18px; padding: 8px;"><a href="menu special.html">Menu Special</a></button>  
+      &nbsp;
+      &nbsp;
+      &nbsp;
+    <button style="background-color: #FCA3B7; font-size: 18px; padding: 8px;"><a href="minuman.html">Minuman</a></button>
+    
+
+<table>
+  <tr>
+    <th>Gambar</th>
+    <th>Nama Dessert</th>
+    <th>Harga</th>
+    <th>Kuantiti</th>
+    <th>Pesan</th>
+  </tr>
+  
+  <tr>
+    <td><img src="https://asset-2.tribunnews.com/travel/foto/bank/images/Cromboloni-Monsieur-Spoon.jpg" alt="Cromboloni Biscoff"></td>
+    <td>Cromboloni Biscoff</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty1"></td>
+    <td><button onclick="orderItem('Cromboloni Biscoff', 5, 'qty1')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://i.ytimg.com/vi/IAW-yge8qM8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD8RXiOcJHQlq5AvsJKglGXW_P04w" alt="Cromboloni Pistachio"></td>
+    <td>Cromboloni Pistachio</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty2"></td>
+    <td><button onclick="orderItem('Cromboloni Pistachio', 5, 'qty2')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://assets.pikiran-rakyat.com/crop/0x276:1440x1436/720x0/webp/photo/2023/12/13/3382408408.jpg" alt="Cromboloni Strawberi"></td>
+    <td>Cromboloni Strawberi</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty3"></td>
+    <td><button onclick="orderItem('Cromboloni Strawberi', 5, 'qty3')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://edesa.my/storage/uploads/products/66a9b122ed454_41c8a281-16b8-400d-8c91-7ef79a0245de.jpeg" alt="Cromboloni Chocolate"></td>
+    <td>Cromboloni Chocolate</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty4"></td>
+    <td><button onclick="orderItem('Cromboloni Chocolate', 5, 'qty4')">ORDER NOW</button></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://png.pngtree.com/png-clipart/20240806/original/pngtree-box-of-donuts-with-different-flavors-png-image_15717511.png" alt="Donut Kotak"></td>
+    <td>Donut Kotak</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty5"></td>
+    <td><button onclick="orderItem('Donut Kotak', 12, 'qty5')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://img-global.cpcdn.com/recipes/2f03520ff84de331/680x781cq80/kek-coklat-kukus-resipi-foto-utama.jpg" alt="Kek Coklat"></td>
+    <td>Kek Coklat</td>
+    <td>RM 34.00</td>
+    <td><input type="number" min="1" max="100 value="1" id="qty6"></td>
+    <td><button onclick="orderItem('Kek Coklat', 34, 'qty6')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://img.lovepik.com/png/20231129/colorful-birthday-cake-decorated-with-melted-strawberries-strawberry-cakes-delicious_721699_wh1200.png" alt="Kek Strawberi"></td>
+    <td>Kek Starwberi</td>
+    <td>RM 32.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty7"></td>
+    <td><button onclick="orderItem('Kek Strawberi', 32, 'qty7')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://caketogether.com/cdn/shop/products/IMG2_53a9bc8c-5166-4803-a714-326c6129fec0_1200x1200.jpg?v=1661501171" alt="Kek Black Forest"></td>
+    <td>Kek Black Forest</td>
+    <td>RM 35.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty8"></td>
+    <td><button onclick="orderItem('Kek Black Forest', 35, 'qty8')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://s3.eu-central-1.amazonaws.com/qatar-delicious/ItemsImages/ItemImage_7459_(0).jpg" alt="Kek Tiramisu"></td>
+    <td>Kek Tiramisu</td>
+    <td>RM 35.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty9"></td>
+    <td><button onclick="orderItem('Kek Tiramisu', 35, 'qty9')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://img.lovepik.com/photo/20211123/large/lovepik-the-fruit-cake-picture_500807625.jpg" alt="Kek Kek Buah"></td>
+    <td>Kek Buah</td>
+    <td>RM 30.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty10"></td>
+    <td><button onclick="orderItem('Kek Buah', 30, 'qty10')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://media.karousell.com/media/photos/products/2017/08/01/cream_puff_with_custard_filling_1501599683_3d33d088.jpg" alt="Cream Puff"></td>
+    <td>Cream Puff</td>
+    <td>RM 10.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty11"></td>
+    <td><button onclick="orderItem('Cream Puff', 10, 'qty11')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.giant.com.my/wp-content/uploads/2021/03/Basic-French-Macarons.jpg" alt="Macaron"></td>
+    <td>Macaron</td>
+    <td>RM 15.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty12"></td>
+    <td><button onclick="orderItem('Macaron', 15, 'qty12')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://images.getrecipekit.com/20230327191314-Rise%2520Waffle_Chocolate%2520Waffles.jpg?aspect_ratio=4:3&quality=90&" alt="Coklat Waffle"></td>
+    <td>Coklat Waffle</td>
+    <td>RM 4.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty13"></td>
+    <td><button onclick="orderItem('Coklat waffle', 4, 'qty13')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.justonecookbook.com/wp-content/uploads/2022/08/Japanese-Dorayaki-3716-500x375.jpg" alt="Dorayaki"></td>
+    <td>Dorayaki</td>
+    <td>RM 1.50</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty14"></td>
+    <td><button onclick="orderItem('Dorayaki', 1.5, 'qty14')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://ae03.alicdn.com/kf/S9a117062af284d28a089f68a7f56b3d5R.jpg_640x640q90.jpg" alt="Cupcake"></td>
+    <td>Cupcake</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty15"></td>
+    <td><button onclick="orderItem('Cupcake', 12, 'qty15')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7w4Fa3uu0pySLMpXGYgEmmpId2cFheCe21A&s" alt="Cheesekut Oreo"></td>
+    <td>Cheesekut Oreo</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty16"></td>
+    <td><button onclick="orderItem('Cheesekut Oreo', 5, 'qty16')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://cheesekut.orderla.my/storage/products/7zjCEI9YxtvcrnIfFBvK6g1vhCg60rtDeztdnKc1.jpeg" alt="Cheesekut Nestum"></td>
+    <td>Cheesekut Nestum</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty17"></td>
+    <td><button onclick="orderItem('Cheesekut Nestum', 5, 'qty17')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://media.karousell.com/media/photos/products/2025/2/28/roti_awan_penang_viral_1740725741_0378b748.jpg" alt="Roti Awan"></td>
+    <td>Roti Awan</td>
+    <td>RM 6.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty18"></td>
+    <td><button onclick="orderItem('Roti Awan', 6, 'qty18')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.lemon8-app.com/seo/image?item_id=7530566882424930834&index=0&sign=4407c681d9e7c8090b45918029546879" alt="Tart Buah"></td>
+    <td>Tart Buah</td>
+    <td>RM 8.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty19"></td>
+    <td><button onclick="orderItem('Tart Buah', 8, 'qty19')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://hellocupcakescompany.com/wp-content/uploads/2019/02/Artboard-13.jpg" alt="Bomboloni"></td>
+    <td>Bomboloni</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty20"></td>
+    <td><button onclick="orderItem('Bomboloni', 12, 'qty20')">ORDER NOW</button></td>
+  </tr>
+   <tr>
+    <td><img src="https://fitricreations.com/wp-content/uploads/2024/03/20240314_055720-scaled.jpg" alt="Kek Tapak Kuda Nutella"></td>
+    <td>Kek Tapak Kuda Nutella</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty21"></td>
+    <td><button onclick="orderItem('Kek Tapak Kuda Nutella', 12, 'qty21')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Vm8k_Mut1mvoIADWwc-81WpdqX6ObHh3rA&s" alt="Kek Tapak Kuda Matcha Crunchy"></td>
+    <td>Kek Tapak Kuda Matcha Crunchy</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty22"></td>
+    <td><button onclick="orderItem('Kek Tapak Kuda Matcha Crunchy', 12, 'qty22')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://hips.hearstapps.com/hmg-prod/images/del019925-chocolate-covered-strawberry-mousse-web-0985-rl-index-67a13512e602a.jpg?crop=0.888888888888889xw:1xh;center,top&resize=1200:*" alt="Chocolate Strawberi Mousse"></td>
+    <td>Chocolate Strawberi Mousse</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty23"></td>
+    <td><button onclick="orderItem('Chocolate Strawberi', 3, 'qty23')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.recipetineats.com/tachyon/2018/09/Chocolate-Mousse_9.jpg?resize=500%2C500" alt="Chocolate Mousse"></td>
+    <td>Chocolate Mousse</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty24"></td>
+    <td><button onclick="orderItem('Chocolate Mousse', 3, 'qty24')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://rumkisgoldenspoon.com/wp-content/uploads/2023/07/Eggless-mango-mousse.jpg" alt="Mango Mousse"></td>
+    <td>Mango Mousse</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty25"></td>
+    <td><button onclick="orderItem('Mango Mousse', 3, 'qty25')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://mymorningmocha.com/wp-content/uploads/2021/11/Easy-Oreo-mousse-recipe.jpg" alt="Oreo Mousse"></td>
+    <td>Oreo Mousse</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty26"></td>
+    <td><button onclick="orderItem('Oreo Mousse', 3, 'qty26')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.freee-foods.co.uk/wp-content/uploads/sites/2/2021/05/FR113_Chocolate-Eclairs-1080-2.jpg" alt="Chocolate Eclair"></td>
+    <td>Chocolate Eclair</td>
+    <td>RM 2.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty27"></td>
+    <td><button onclick="orderItem('Chocolate Eclair', 2, 'qty27')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.womanandhomemagazine.co.za/wp-content/uploads/2024/09/Screenshot-2024-09-05-at-10.00.23.png" alt="Caramel Eclair"></td>
+    <td>Caramel Eclair</td>
+    <td>RM 2.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty28"></td>
+    <td><button onclick="orderItem('Caramel Eclair', 2, 'qty28')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.cordonbleu.edu/Files/MediaFile/52201.jpg" alt="Raspberry Eclair"></td>
+    <td>Raspberry Eclair</td>
+    <td>RM 2.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty29"></td>
+    <td><button onclick="orderItem('Raspberry Eclair', 2, 'qty29')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+    <td><img src="https://img.freepik.com/premium-photo/eclair-with-blueberry-cream-blueberry-dessert-black-stone-plate-top-view-rustic-style_187166-59478.jpg?w=360" alt="Blueberry Eclair"></td>
+    <td>Blueberry Eclair</td>
+    <td>RM 2.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty30"></td>
+    <td><button onclick="orderItem('Blueberry Eclair', 2, 'qty30')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://i0.wp.com/theunicook.com/wp-content/uploads/2021/08/IMG_6517-2.jpg?resize=1200%2C710&ssl=1" alt="Passion Fruit & Meringue Eclair"></td>
+    <td>Passion Fruit & Meringue Eclair</td>
+    <td>RM 2.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty31"></td>
+    <td><button onclick="orderItem('Passion Fruit & Meringue Eclair', 2, 'qty31')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlQSOpJyKpfkuQuLnRRKsgwcnOlLiv1y0SywqKHJs_LLNwy9bLsAZW51QB22GuzHPqnzc&usqp=CAU" alt="Kek Batik"></td>
+    <td>Kek Batik</td>
+    <td>RM 24.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty32"></td>
+    <td><button onclick="orderItem('Kek Batik', 24, 'qty32')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAJSdB0BIYTYJV8o9ar_jD6Fv3sVWRzqUuw3KM1VdSnzTZk2bffoqfRlyazhlUoj46PZg&usqp=CAU" alt="Baby Crean Horn"></td>
+    <td>Baby Cream Horn</td>
+    <td>RM 6.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty33"></td>
+    <td><button onclick="orderItem('Baby Cream Horn', 6, 'qty33')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://media.karousell.com/media/photos/products/2022/9/15/cheese_tart_1663204596_afcb8d58.jpg" alt="Cheese Tart"></td>
+    <td>Cheese Tart</td>
+    <td>RM 4.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty34"></td>
+    <td><button onclick="orderItem('Cheese Tart', 4, 'qty34')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://www.maybakels.com/wp-content/uploads/sites/16/2019/01/emu-muffin-choc.jpg" alt="Chocolate Muffin"></td>
+    <td>Chocolate Muffin</td>
+    <td>RM 1.20</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty35"></td>
+    <td><button onclick="orderItem('Chocolate Muffin', 1.2, 'qty35')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://www.rainbownourishments.com/wp-content/uploads/2023/02/vegan-red-velvet-cupcakes-1.jpg" alt="Red Velvet Muffin"></td>
+    <td>Red Velvet Muffin</td>
+    <td>RM 1.20</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty36"></td>
+    <td><button onclick="orderItem('Red Velvet Muffin', 1.2, 'qty36')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://i.ytimg.com/vi/uUGCBUaZ6oM/maxresdefault.jpg" alt="Agar-Agar Buah"></td>
+    <td>Agar-Agar Buah</td>
+    <td>RM 1.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty37"></td>
+    <td><button onclick="orderItem('Agar-Agar Buah', 1, 'qty37')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://sallysbakingaddiction.com/wp-content/uploads/2016/06/blueberry-pie.jpg" alt="Pie Blueberry"></td>
+    <td>Pie Blueberry</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty38"></td>
+    <td><button onclick="orderItem('Pie Blueberry', 12, 'qty38')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://thecaglediaries.com/wp-content/uploads/2024/05/Raspberry-Pie-Featured-Image.jpg" alt="Pie Raspberry"></td>
+    <td>Pie Raspberry</td>
+    <td>RM 12.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty39"></td>
+    <td><button onclick="orderItem('Pie Raspberry', 12, 'qty39')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_6_0OHse_PVulO4D3YeK5D5Z4OgC3HwtMuw&s" alt="Brownies"></td>
+    <td>Brownies</td>
+    <td>RM 20.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty40"></td>
+    <td><button onclick="orderItem('Brownies', 12, 'qty40')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://www.mec3.com/Media/prodottigelato-basi/quella-family/quella-crunchy-coppetta-variegato.jpg" alt="Gelato ChocolateCrunchy"></td>
+    <td>Gelato Chocolate Crunchy</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty41"></td>
+    <td><button onclick="orderItem('Gelato Chocolate Crunchy', 3, 'qty41')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://www.mec3.com/Media/prodottigelato-basi/quella-family/Quella-Amarena-Crunchy.jpg" alt="Gelato Amarena Crunchy"></td>
+    <td>Gelato Amarena Crunchy</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty42"></td>
+    <td><button onclick="orderItem('Gelato Amarena Crunchy', 3, 'qty42')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://www.mec3.com/Media/prodottigelato-basi/quella-family/coppette_2021/coppetta_quella_white.jpg" alt="Gelato Vanila"></td>
+    <td>Gelato Vanila</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty43"></td>
+    <td><button onclick="orderItem('Gelato Vanila', 3, 'qty43')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://www.mec3.com/Media/prodottigelato-basi/quella-family/coppette%202021/coppetta_quella_ruby.jpg" alt="Gelato Ruby"></td>
+    <td>Gelato Ruby</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty44"></td>
+    <td><button onclick="orderItem('Gelato Ruby', 3, 'qty44')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://gelq-1fb55.kxcdn.com/12302-home_default/quella-pistacchio-6-kg-mec-3.jpg" alt="Gelato Pistachio"></td>
+    <td>Gelato Pistachio</td>
+    <td>RM 3.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty45"></td>
+    <td><button onclick="orderItem('Gelato Pistachio', 3, 'qty45')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://kreamyvegan.com/wp-content/uploads/2024/02/20240229_Chocolate-bingsu_2-500x500.jpg?crop=1" alt="Chocolate Bingsu"></td>
+    <td>Chocolate Bingsu</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty46"></td>
+    <td><button onclick="orderItem('Chocolate Bingsu', 5, 'qty46')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://png.pngtree.com/png-vector/20230831/ourmid/pngtree-bingsu-strawberry-with-ice-cream-3d-render-png-image_9193726.png" alt="Strawberi Bingsu"></td>
+    <td>Strawberi Bingsu</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty47"></td>
+    <td><button onclick="orderItem('Strawberi Bingsu', 5, 'qty47')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://assets.epicurious.com/photos/64b06ce15265536910e94586/1:1/w_4068,h_4068,c_limit/Bingsu_HERO_071223_56686.jpg" alt="Mango Bingsu"></td>
+    <td>Mango Bingsu</td>
+    <td>RM 5.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty48"></td>
+    <td><button onclick="orderItem('Mango Bingsu', 5, 'qty48')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6AUnRPAkzIW69vc0tXkzy2VN8Hn4q0rYN6Q&s" alt="Sagu Gula Melaka"></td>
+    <td>Sagu Gula Melaka</td>
+    <td>RM 2.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty49"></td>
+    <td><button onclick="orderItem('Sagu Gula Melaka', 2, 'qty49')">ORDER NOW</button></td>
+  </tr>
+  <tr>
+  <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmt-pqLgJi1ha_x8ejndy8iQlo_1eQkfA1KWVxtbguDkQJqsOsa-v2a5UqUg8X9wE6V2w&usqp=CAU" alt="Cake In Bowl"></td>
+    <td>Cake In Bowl</td>
+    <td>RM 10.00</td>
+    <td><input type="number" min="1" max="100" value="1" id="qty50"></td>
+    <td><button onclick="orderItem('Cake In Bowl', 10, 'qty50')">ORDER NOW</button></td>
+  </tr>
+</table>
+
+<script>
+function orderItem(name, price, qtyId) {
+  let qty = parseInt(document.getElementById(qtyId).value);
+  if (qty < 1) {
+    alert("Sila masukkan kuantiti yang sah!");
+    return;
+  }
+
+  let order = JSON.parse(localStorage.getItem('order')) || [];
+  order.push({name: name, price: price * qty, quantity: qty});
+  localStorage.setItem('order', JSON.stringify(order));
+  alert(`${name} telah diorder!`);
+  window.location.href = 'pesanan.html';
+}
+</script>
+
+</body>
+</html>

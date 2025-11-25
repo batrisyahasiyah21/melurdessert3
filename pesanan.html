@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pesanan</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #87CEEB; 
+            color: #4169E1;
+            text-align: center; 
+            padding: 50px; 
+        }
+        table { 
+            margin: 0 auto; 
+            border-collapse: collapse; 
+            width: 80%; 
+        }
+        th, td { 
+            border: 1px solid #ccc; 
+            padding: 10px; 
+            text-align: center;
+        }
+        th { 
+            background-color: #f2f2f2; 
+        }
+        #total { 
+            margin-top: 20px; 
+            font-size: 20px; 
+        }
+        button { 
+            margin-top: 20px; 
+            padding: 10px 20px; 
+            border: none; 
+            border-radius: 6px; 
+            background-color: #4CAF50; 
+            color: white; 
+            cursor: pointer; 
+        }
+        a { 
+            margin: 0 10px; 
+            display: inline-block; 
+            margin-top: 20px; 
+            font-family: Arial Rounded MT Bold;
+            font-size: 24px;
+            color: inherit;
+            text-decoration: none;
+        }
+        img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+        }
+        input[type="number"] {
+            width: 60px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Senarai Pesanan Anda</h1>
+
+    <table id="orderTable"></table>
+
+    <div id="total"></div>
+
+    <button onclick="checkout()">Submit</button>
+
+    <br><br>
+    <button style="background-color: #ADD8E6; font-size: 18px; padding: 8px; height: 60px"><a href="Melur Dessert.html">🏠Home</a></button>
+    &nbsp;
+    &nbsp;
+    &nbsp;
+    <button style="background-color: #ADD8E6; font-size: 18px; padding: 8px; height: 60px"><a href="menu special.html">🎂Menu Special</a></button>
+    &nbsp;
+    &nbsp;
+    &nbsp;
+    <button style="background-color: #ADD8E6; font-size: 18px; padding: 8px; height: 60px"><a href="dessert.html">🧁Dessert</a></button>
+    &nbsp;
+    &nbsp;
+    &nbsp;
+    <button style="background-color: #ADD8E6; font-size: 18px; padding: 8px; height: 60px"><a href="minuman.html">🧋Minuman</a></button>
+    &nbsp;
+    &nbsp;
+    &nbsp;
+    <button style="background-color: #ADD8E6; font-size: 18px; padding: 8px; height: 60px"><a href="KomenatauTak.html">➡️Seterusnya</a></button>
+
+    <script>
+        // Ambil data pesanan dari localStorage
+        let order = JSON.parse(localStorage.getItem('order')) || [];
+
+        function displayOrder() {
+            let table = document.getElementById('orderTable');
+            table.innerHTML = `
+                <tr>
+                    
+                    <th>Nama</th>
+                    <th>Harga (RM)</th>
+                    <th>Batal</th>
+                </tr>
+            `;
+
+            let totalKeseluruhan = 0;
+
+            order.forEach((item, index) => {
+                let harga = Number(item.price ?? 0);
+                let qty = Number(item.qty ?? 1);
+                totalKeseluruhan += harga * qty;
+
+                let row = table.insertRow();
+                row.innerHTML = `
+                    <td>${item.name}</td>
+                    <td>${harga.toFixed(2)}</td>
+                    <td>
+                        <button onclick="removeItem(${index})" style="background-color:#f44336;color:white;border:none;padding:5px 10px;border-radius:5px;">Cancel</button>
+                    </td>
+                `;
+            });
+
+            document.getElementById('total').textContent = "Jumlah Keseluruhan: RM " + totalKeseluruhan.toFixed(2);
+        }
+
+        function updateQty(index, newQty) {
+            newQty = Number(newQty);
+            if(newQty < 1) newQty = 1;
+            order[index].qty = newQty;
+            localStorage.setItem('order', JSON.stringify(order));
+            displayOrder();
+        }
+
+        function removeItem(index) {
+            order.splice(index, 1);
+            localStorage.setItem('order', JSON.stringify(order));
+            displayOrder();
+        }
+
+        function checkout() {
+            if(order.length === 0){
+                alert("Anda Tidak Membuat Pesanan!");
+                return;
+            }
+
+            let totalKeseluruhan = order.reduce((sum, item) => {
+                let harga = Number(item.price ?? 0);
+                let qty = Number(item.qty ?? 1); 
+                return sum + harga * qty;
+            }, 0);
+
+            alert("Pesanan Dibuat! Jumlah RM " + totalKeseluruhan.toFixed(2));
+            order = [];
+            localStorage.removeItem('order');
+            displayOrder();
+        }
+
+        displayOrder();
+    </script>
+</body>
+</html>

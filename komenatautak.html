@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Komen Atau Tak</title>
+    <style>
+        body {
+            font-family: Arial Black, sans-serif;
+            background-color: #F2D2BD;
+            color: #800000;
+            text-align: center;
+            margin: 0;
+            padding: 50px;
+            overflow-x: hidden;
+            overflow-y: hidden;
+            position: relative;
+            height: 100vh;
+        }
+
+        h1 {
+            font-size: 50px;
+            opacity: 0;
+            animation: fadeInDown 2s ease forwards;
+        }
+
+        .btn {
+            margin-top: 40px;
+            padding: 15px 30px;
+            font-size: 20px;
+            color: #800000;
+            background-color: #FFB6C1;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            opacity: 0;
+            animation: fadeIn 2s ease 2s forwards; /* delay 2s */
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ffe4ec;
+            transform: scale(1.1);
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            0% {opacity: 0; transform: translateY(-50px);}
+            100% {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes fadeInUp {
+            0% {opacity: 0; transform: translateY(50px);}
+            100% {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes fadeIn {
+            0% {opacity: 0;}
+            100% {opacity: 1;}
+        }
+
+        /* Dessert confetti animation */
+        .confetti {
+            position: absolute;
+            font-size: 30px;
+            top: -50px;
+            animation: fall linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Anda Nak Komen Atau Tak ?</h1>
+    <a href="komen.html" class="btn">Komen</a>
+    &nbsp;
+    &nbsp;
+    &nbsp;
+    <a href="terimakasih.html" class="btn">Langkau</a>
+    <script>
+        // Dessert emoji array
+        const desserts = ["👍", "✉️", "🔥", "💖", "😍", "🥰", "🤩", "✨"];
+        const colors = ["#fff", "#ffe4ec", "#ffccf9"];
+
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.classList.add('confetti');
+            confetti.textContent = desserts[Math.floor(Math.random() * desserts.length)];
+
+            // Random horizontal position
+            confetti.style.left = Math.random() * window.innerWidth + 'px';
+
+            // Random animation duration and size
+            confetti.style.animationDuration = (3 + Math.random() * 3) + 's';
+            confetti.style.fontSize = (20 + Math.random() * 20) + 'px';
+            confetti.style.color = colors[Math.floor(Math.random() * colors.length)];
+
+            document.body.appendChild(confetti);
+
+            // Remove after animation
+            setTimeout(() => confetti.remove(), 6000);
+        }
+
+        // Create confetti every 300ms
+        setInterval(createConfetti, 300);
+    </script>
+</body>
+</html>
